@@ -161,3 +161,65 @@ label{display:block;font-size:.92rem}#notice{display:block;margin-top:7px}detail
  .shelf .readout p{margin:.4em 0}
  .intro p{letter-spacing:0;font-size:clamp(.875rem,4.1vw,1rem)}
 }
+
+/* Family occasions */
+.peachFeature,.giving,.printStation{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6%}
+.peachFeature{border-top:1px solid var(--line);padding-block:clamp(36px,5vw,75px);grid-template-columns:44% 1fr}
+.detailCrop{aspect-ratio:1.3;background:#edc9ae url(/daijiaobu-menu/site/peony.webp) 50% 37%/187% auto no-repeat}
+.featureCopy{max-width:34em}
+.featureCopy h2,.peachEssay h2,.giving h2,.pickGift h2,#letter h2{font-size:clamp(1.5rem,2.15vw,2.08rem);margin:.48em 0;letter-spacing:.04em;line-height:1.48;text-wrap:balance}
+.featureCopy .actions{margin-top:1.6em}
+.tasteNotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3%;margin-top:2rem}
+.tasteNotes .detailCrop{aspect-ratio:1.6}
+.tasteNotes .flower{background-size:298%;background-position:58% 40%}
+.tasteNotes .gold{background-size:350%;background-position:2% 39%}
+.tasteNotes .leaf{background-size:345%;background-position:83% 15%}
+.tasteNotes h3{font-size:1.31rem;line-height:1.5;margin:1.1rem 0 .4rem}
+.tasteNotes p{margin:0}
+.pickGift{border-left:2px solid #c8a16b;padding:0 0 0 2rem;margin:clamp(38px,5vw,84px) auto}
+.pickGift h2{font-size:clamp(1.3rem,2vw,1.7rem)}
+.giving{background:var(--warm);padding:4.5%;grid-template-columns:40% 1fr}
+.keepsake{padding:12% 6%;background:linear-gradient(122deg,#ad4032,#872418);outline:3px double #e0b373;outline-offset:-11px;text-align:center;color:#ffe6bf;font-family:var(--serif);transform:rotate(-3deg);box-shadow:0 12px 18px #53350e18}
+.keepsake p{font-size:clamp(1.2rem,2vw,2.1rem);letter-spacing:.08em;color:#fff7e3}
+.keepsake small{letter-spacing:.15em;font-size:.9rem}
+#letter .rubric,.peachEssay .rubric,.featureCopy .rubric{display:block}
+.printStation{margin-top:2em;grid-template-columns:40% 54%}
+.signature{display:grid;grid-template-columns:1fr 1fr;gap:1em}
+.compose input,.compose select,.compose textarea{border:1px solid #cdb89d;line-height:1.5}
+.compose textarea{min-height:7em;display:block;margin:4px 0 1em}
+.compose button.line{padding:3px 0}
+.compose #writeAgain{font-size:.9rem;margin-top:1em}
+#printSheet{background:#f4ece0;padding:7%;display:grid;gap:clamp(14px,2vw,28px)}
+#printSheet canvas{width:100%;height:auto;display:block;box-shadow:0 5px 15px #5533101c}
+#printStatus{display:block;margin:.85rem 0;color:var(--muted);font-size:.875rem}
+@media(max-width:900px){
+ .peachFeature,.giving,.printStation{gap:4%;grid-template-columns:42% 54%}
+ .peachFeature .detailCrop{aspect-ratio:.94}
+ .tasteNotes h3{font-size:1.15rem;letter-spacing:.015em}
+ .compose .actions{column-gap:1em}
+}
+@media(max-width:700px){
+ .peachFeature,.giving,.printStation,.tasteNotes{grid-template-columns:1fr;gap:20px}
+ .peachFeature .detailCrop{aspect-ratio:1.6}
+ .tasteNotes{gap:28px}
+ .tasteNotes h3{margin:.9em 0 .35em;font-size:1.25rem}
+ .giving{padding:24px 18px}
+ .keepsake{max-width:350px;width:90%;margin:8px auto}
+ .pickGift{padding-left:1rem;margin-block:2.2em}
+ .pickGift .actions{gap:0 1em}
+ .printStation{margin-top:1rem}
+ .signature input{padding-inline:.6rem}
+ .compose .actions{column-gap:14px}
+ .compose .cta{padding:.6em 1em}
+}
+@media print{
+ @page{size:A4 portrait;margin:16mm}
+ body.paperPrint> :not(main),.paperPrint main> :not(.interior),.paperPrint .interior> :not(#letter),.paperPrint #letter> :not(.printStation),.paperPrint .compose{display:none!important}
+ body.paperPrint,.paperPrint .interior,.paperPrint #letter,.paperPrint .printStation,.paperPrint #printSheet{display:block;margin:0 auto;padding:0;width:100%;max-width:none;background:white;border:0}
+ .paperPrint #printSheet canvas{width:153mm;margin:12mm auto;box-shadow:none;break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+
+.craftLead{max-width:42em}#keepImage img{margin-top:.85rem;border:1px solid var(--line)}
+.localAnswers>div{border-top:1px solid var(--line);padding:1.4rem 0}
+.localAnswers h3{font:600 clamp(1.13rem,2vw,1.4rem)/1.6 var(--serif);letter-spacing:.02em}
+.localAnswers p{margin:.55em 0}
