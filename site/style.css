@@ -149,3 +149,15 @@ label{display:block;font-size:.92rem}#notice{display:block;margin-top:7px}detail
  .nine a span{margin-top:.16rem;letter-spacing:.08em}
  .range{text-shadow:0 1px 4px #350000;color:#fff1ce}
 }
+
+.fine{flex-wrap:wrap;gap:.5rem 1.25rem}
+.bottom>div:nth-child(2){max-width:26em}
+#sharing{max-width:40em;color:var(--ink);border-left:2px solid #b7834c;padding-left:1em}
+#sharing[hidden]{display:none}
+@media(max-width:700px){
+ .fine{display:grid;gap:6px}
+ .readout,.readout p,.tastes,.occasion,.range,.nine a,.nine a span{font-size:.875rem}
+ .readout li{gap:.4rem}
+ .shelf .readout p{margin:.4em 0}
+ .intro p{letter-spacing:0;font-size:clamp(.875rem,4.1vw,1rem)}
+}
