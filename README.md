@@ -1,6 +1,6 @@
 # 呆胶布包子铺 · 喜事礼笼菜单
 
-[图文展示](https://jungmiles33.github.io/daijiaobu-menu/site/) · [文字菜单](https://jungmiles33.github.io/daijiaobu-menu/) · [原站](https://daijiaobu-bao-hz.agizzt.chatgpt.site/)
+[杭州九和路店家宴喜包菜单](https://jungmiles33.github.io/daijiaobu-menu/hangzhou/) · [图文展示](https://jungmiles33.github.io/daijiaobu-menu/site/) · [文字菜单](https://jungmiles33.github.io/daijiaobu-menu/) · [原站](https://daijiaobu-bao-hz.agizzt.chatgpt.site/)
 
 杭州上城九和路店礼笼菜单，更新于 2026-12-21。本页提供菜单与分食指南，不提供下单和支付功能。字体授权文件保留在 site/type 目录。
 
