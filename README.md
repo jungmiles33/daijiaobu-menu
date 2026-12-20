@@ -1,8 +1,8 @@
 # 呆胶布包子铺 · 喜事礼笼菜单
 
-[图文官网](https://daijiaobu-bao-hz.agizzt.chatgpt.site/) · [原版菜单](https://daijiaobu-bao-hz.agizzt.chatgpt.site/menu/) · [设计文档网页版](https://jungmiles33.github.io/daijiaobu-menu/)
+[图文展示](https://jungmiles33.github.io/daijiaobu-menu/site/) · [文字菜单](https://jungmiles33.github.io/daijiaobu-menu/) · [原站](https://daijiaobu-bao-hz.agizzt.chatgpt.site/)
 
-非交易性面点设计文档。以下为 2026 年 12 月 21 日的公开设计示例，不提供下单或支付功能。
+中式面点的设计文档，更新于 2026-12-21。设计展示仅供参考，不提供下单和支付功能。图片由 AI 生成。字体授权文件保留在 site/type 目录。
 
 呆胶布包子铺杭州九和路店位于杭州市上城区九和路云月湾4栋107。这份菜单收录杭州定制面点的四款设计，共九种造型、六种馅料。礼笼为设计方案，参考价仅供预算，暂未发售。
 
